@@ -1,0 +1,149 @@
+/* ===== Base Navbar ===== */
+.navbar {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+
+  /* Premium Glassmorphism */
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+
+  padding: 1rem 0;
+}
+
+.navContainer {
+  max-width: 1300px;
+  width: 100%;
+  margin: auto;
+  padding: 0 2rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== Logo ===== */
+.logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: white;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+/* ===== Desktop Nav ===== */
+.navLinks {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.navLinks li {
+  list-style: none;
+}
+
+.navLinks a {
+  position: relative;
+  font-size: 1.05rem;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.navLinks a:hover {
+  color: #a5b4fc;
+  text-shadow: 0 0 10px #a5b4fc;
+}
+
+/* Button in nav */
+.navButton {
+  padding: 0.55rem 1.2rem;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  border-radius: 12px;
+  color: white !important;
+  font-weight: 600;
+  box-shadow: 0 5px 18px rgba(79,70,229,0.35);
+}
+
+.navButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(79,70,229,0.45);
+}
+
+/* ===== Hamburger Icon (Mobile) ===== */
+.menuIcon {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== Mobile Menu ===== */
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 75%;
+  max-width: 300px;
+  height: 100vh;
+  background: #45498b;
+  backdrop-filter: blur(15px);
+  padding: 6rem 2rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  transition: right 0.4s ease;
+}
+
+.mobileMenu a {
+  font-size: 1.3rem;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.mobileButton {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  padding: 0.8rem 1.2rem;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.closeIcon {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: white;
+  cursor: pointer;
+}
+
+
+.open {
+  right: 0;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .navLinks {
+    display: none;
+  }
+  .menuIcon {
+    display: block;
+  }
+}
+@media (max-width: 400px) {
+  .navContainer {
+    padding: 0 1rem;
+  }
+}

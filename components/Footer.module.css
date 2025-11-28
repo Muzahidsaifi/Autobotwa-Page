@@ -1,0 +1,84 @@
+.footerSection {
+  background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
+  color: #d1d5db;
+  padding: 5rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.footerSection::before {
+  content: '';
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  top: -25%;
+  left: -25%;
+  background: radial-gradient(circle at 50% 50%, rgba(79,70,229,0.08), transparent 70%);
+  transform: rotate(45deg);
+  z-index: 0;
+}
+
+.footerContent {
+  position: relative;
+  z-index: 1;
+}
+
+.footerText {
+  color: #9ca3af;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.socialLinks {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.socialLink {
+  color: #9ca3af;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  position: relative;
+  font-size: 1rem;
+}
+
+.socialLink::after {
+  content: '';
+  display: block;
+  width: 0%;
+  height: 2px;
+  background: #4f46e5; /* accent color */
+  transition: width 0.3s ease;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.socialLink:hover {
+  color: #ffffff;
+}
+
+.socialLink:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .footerSection {
+    padding: 4rem 1.5rem;
+  }
+  .socialLinks {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .footerText {
+    font-size: 0.85rem;
+  }
+}

@@ -1,0 +1,114 @@
+.pricingSection {
+  padding: clamp(3rem, 6vw, 6rem) clamp(1rem, 4vw, 2rem);
+  background: linear-gradient(135deg, #f3f4f6 0%, #ffffff 100%);
+}
+
+/* Responsive Heading */
+.pricingHeading {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+  color: #1f2937;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Flexible Card Container */
+.plansContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(1.5rem, 3vw, 2rem);
+}
+
+/* Responsive Card */
+.planCard {
+  background: white;
+  border-radius: 24px;
+  padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.2rem, 3vw, 2rem);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  flex: 1 1 clamp(260px, 45%, 300px); /* Makes it perfect from 320px to tablet */
+  max-width: 350px;
+  transition: all 0.4s ease;
+}
+
+.planCard:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+}
+
+/* Titles */
+.planTitle {
+  font-size: clamp(1.4rem, 3vw, 1.75rem);
+  font-weight: 700;
+  color: #4f46e5;
+  margin-bottom: 1rem;
+}
+
+/* Dynamic Price Text */
+.planPrice {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 1.5rem;
+}
+
+/* Features List */
+.planFeatures {
+  color: #4b5563;
+  margin-bottom: 2rem;
+  list-style: none;
+  padding-left: 0;
+  font-size: clamp(0.9rem, 1.7vw, 1rem);
+}
+
+.planFeatures li::before {
+  content: "✔ ";
+  color: #4f46e5;
+  font-weight: bold;
+}
+
+/* Button */
+.planButton {
+  padding: clamp(0.6rem, 1.5vw, 0.75rem) clamp(1.5rem, 3vw, 2rem);
+  font-weight: 600;
+  border-radius: 16px;
+  background: #4f46e5;
+  color: white;
+  box-shadow: 0 10px 20px rgba(79,70,229,0.3);
+  transition: all 0.3s ease;
+  font-size: clamp(0.9rem, 1.8vw, 1rem);
+}
+
+.planButton:hover {
+  background: #4338ca;
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 15px 25px rgba(79,70,229,0.4);
+}
+
+/* ---- Breakpoints ---- */
+
+/* Tablets (<= 768px) */
+@media (max-width: 768px) {
+  .plansContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Small Phones (<= 480px) */
+@media (max-width: 480px) {
+  .planCard {
+    max-width: 100%;
+  }
+}
+
+/* Extra Small Devices (<= 360px) */
+@media (max-width: 360px) {
+  .planPrice {
+    font-size: 1.9rem;
+  }
+  .planTitle {
+    font-size: 1.3rem;
+  }
+}
